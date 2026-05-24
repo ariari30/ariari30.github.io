@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>김민수 | 소프트웨어 개발자</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+
+  <div class="page">
+    <!-- Left Sidebar -->
+    <header class="sidebar">
+      <div class="sidebar-inner">
+        <div class="sidebar-top">
+          <div class="sidebar-avatar">
+            <div class="sidebar-avatar-frame">
+              <img src="P.png" alt="김민수 프로필 사진" width="120" height="120">
+            </div>
+          </div>
+          <h1 class="sidebar-name">
+            <a href="#">김민수</a>
+          </h1>
+          <h2 class="sidebar-title">소프트웨어 개발자</h2>
+          <p class="sidebar-tagline">
+            사용자에게 가치 있는 서비스를 만들고,<br>
+            기술로 더 나은 경험을 설계합니다.
+          </p>
+
+          <nav class="sidebar-nav" aria-label="섹션 내비게이션">
+            <ol>
+              <li>
+                <a href="#about" class="nav-link">
+                  <span class="nav-index">01.</span> 지원 동기
+                </a>
+              </li>
+              <li>
+                <a href="#personality" class="nav-link">
+                  <span class="nav-index">02.</span> 성격
+                </a>
+              </li>
+              <li>
+                <a href="#philosophy" class="nav-link">
+                  <span class="nav-index">03.</span> 생활신조
+                </a>
+              </li>
+              <li>
+                <a href="#experience" class="nav-link">
+                  <span class="nav-index">04.</span> 경험
+                </a>
+              </li>
+              <li>
+                <a href="#goals" class="nav-link">
+                  <span class="nav-index">05.</span> 입사 후 포부
+                </a>
+              </li>
+            </ol>
+          </nav>
+        </div>
+
+        <ul class="social-links" aria-label="소셜 링크">
+          <li>
+            <a href="#" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Email">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Mobile Header -->
+    <div class="mobile-header">
+      <a href="#" class="mobile-logo">
+        <img src="P.png" alt="" class="mobile-avatar" width="36" height="36">
+        김민수
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <svg class="icon-menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile Nav Overlay -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="모바일 내비게이션">
+      <ol>
+        <li><a href="#about" class="mobile-nav-link"><span>01.</span> 지원 동기</a></li>
+        <li><a href="#personality" class="mobile-nav-link"><span>02.</span> 성격</a></li>
+        <li><a href="#philosophy" class="mobile-nav-link"><span>03.</span> 생활신조</a></li>
+        <li><a href="#experience" class="mobile-nav-link"><span>04.</span> 경험</a></li>
+        <li><a href="#goals" class="mobile-nav-link"><span>05.</span> 입사 후 포부</a></li>
+      </ol>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main">
+      <!-- About / Motivation -->
+      <section id="about" class="section section-about">
+        <h2 class="section-heading">
+          <span class="heading-index">01.</span>
+          <span class="heading-text">지원 동기 및 포부</span>
+        </h2>
+        <div class="about-grid reveal">
+          <div class="about-text">
+            <p>
+              안녕하세요. 소프트웨어 개발자로서 사용자에게 가치 있는 서비스를 제공하고 싶은
+              <a href="#" class="inline-link">김민수</a>입니다.
+            </p>
+            <p>
+              저는 대학에서 컴퓨터공학을 전공하며 프로그래밍의 기초를 다졌고, 졸업 후 2년간 스타트업에서 웹 개발 업무를 담당했습니다. 빠르게 변화하는 IT 업계에서 새로운 기술을 학습하고 적용하는 것에 큰 흥미를 느끼며, 특히 사용자 경험을 개선하는 기술적 솔루션을 찾는 것을 좋아합니다.
+            </p>
+            <p>
+              귀사는 혁신적인 기술력과 우수한 개발 문화로 업계에서 인정받고 있으며, 이러한 환경에서 저의 기술적 역량을 더욱 발전시키고 의미 있는 프로젝트에 기여하고 싶습니다.
+            </p>
+
+            <ul class="skill-list" aria-label="기술 스택">
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>React Native</li>
+              <li>Node.js</li>
+              <li>HTML &amp; CSS</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Personality -->
+      <section id="personality" class="section">
+        <h2 class="section-heading">
+          <span class="heading-index">02.</span>
+          <span class="heading-text">성격의 장단점</span>
+        </h2>
+        <div class="section-body">
+          <div class="featured-list">
+            <article class="featured-item reveal">
+              <div class="featured-content">
+                <p class="featured-label">Strength</p>
+                <h3>
+                  <a href="#" class="featured-title">꾸준한 학습 의지</a>
+                </h3>
+                <p class="featured-desc">
+                  새로운 기술 트렌드에 관심이 많아 개인 시간을 활용해 온라인 강의를 수강하고 사이드 프로젝트를 진행합니다. 변화하는 기술 환경 속에서도 스스로 성장하는 개발자가 되기 위해 노력합니다.
+                </p>
+                <ul class="skill-list">
+                  <li>자기주도 학습</li>
+                  <li>사이드 프로젝트</li>
+                  <li>기술 트렌드</li>
+                </ul>
+              </div>
+              <div class="featured-image" aria-hidden="true">
+                <div class="image-placeholder">
+                  <span>01</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="featured-item reveal">
+              <div class="featured-content">
+                <p class="featured-label">Strength</p>
+                <h3>
+                  <a href="#" class="featured-title">협업과 소통</a>
+                </h3>
+                <p class="featured-desc">
+                  팀 프로젝트에서 다른 개발자, 디자이너, 기획자와 원활히 소통하며 공동의 목표를 달성하는 것을 중요하게 생각합니다. 다양한 관점을 존중하고 함께 더 나은 결과를 만들어갑니다.
+                </p>
+                <ul class="skill-list">
+                  <li>팀워크</li>
+                  <li>커뮤니케이션</li>
+                  <li>협업</li>
+                </ul>
+              </div>
+              <div class="featured-image" aria-hidden="true">
+                <div class="image-placeholder">
+                  <span>02</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="featured-item reveal">
+              <div class="featured-content">
+                <p class="featured-label">Strength</p>
+                <h3>
+                  <a href="#" class="featured-title">문제 해결 지향적</a>
+                </h3>
+                <p class="featured-desc">
+                  복잡한 버그나 기술적 이슈에 직면했을 때 포기하지 않고 다양한 접근 방법을 시도하여 해결책을 찾습니다. 끈기 있게 원인을 분석하고 최적의 해결책을 도출합니다.
+                </p>
+                <ul class="skill-list">
+                  <li>디버깅</li>
+                  <li>분석력</li>
+                  <li>끈기</li>
+                </ul>
+              </div>
+              <div class="featured-image" aria-hidden="true">
+                <div class="image-placeholder">
+                  <span>03</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="featured-item reveal">
+              <div class="featured-content">
+                <p class="featured-label">Weakness</p>
+                <h3>
+                  <a href="#" class="featured-title">완벽주의 성향</a>
+                </h3>
+                <p class="featured-desc">
+                  때로는 코드의 완성도에 지나치게 집착하여 일정에 영향을 줄 수 있습니다. 이를 개선하기 위해 우선순위를 명확히 하고 적정 수준의 완성도를 목표로 하는 연습을 하고 있습니다.
+                </p>
+                <ul class="skill-list">
+                  <li>우선순위</li>
+                  <li>일정 관리</li>
+                  <li>균형</li>
+                </ul>
+              </div>
+              <div class="featured-image image-placeholder--alt" aria-hidden="true">
+                <div class="image-placeholder">
+                  <span>04</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Philosophy -->
+      <section id="philosophy" class="section">
+        <h2 class="section-heading">
+          <span class="heading-index">03.</span>
+          <span class="heading-text">생활신조</span>
+        </h2>
+        <div class="section-body reveal">
+          <blockquote class="philosophy-block">
+            <p class="philosophy-quote">"기술은 사람을 위해 존재한다"</p>
+          </blockquote>
+          <p>
+            개발자로서 항상 사용자의 관점에서 생각하려 노력합니다. 아무리 기술적으로 뛰어난 코드라도 실제 사용자에게 도움이 되지 않는다면 의미가 없다고 생각합니다.
+          </p>
+          <p>
+            사용자가 더 편리하고 효율적으로 업무를 처리할 수 있도록 돕는 것이 개발자의 사명이라고 믿습니다. 기술과 사람 사이의 간극을 메우는 것, 그것이 제가 추구하는 개발의 본질입니다.
+          </p>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section">
+        <h2 class="section-heading">
+          <span class="heading-index">04.</span>
+          <span class="heading-text">학창시절 경험 및 특이사항</span>
+        </h2>
+        <div class="section-body">
+          <div class="experience-layout reveal">
+            <div class="experience-tabs" role="tablist" aria-label="경험 목록">
+              <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-0" id="tab-0" data-index="0">
+                <span class="tab-period">대학 3학년</span>
+                <span class="tab-title">해커톤 · 지역 상권 활성화 앱</span>
+              </button>
+              <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-1" id="tab-1" data-index="1">
+                <span class="tab-period">대학 4년간</span>
+                <span class="tab-title">학회 · 프로그래밍 멘토링</span>
+              </button>
+              <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2" data-index="2">
+                <span class="tab-period">졸업 후 2년</span>
+                <span class="tab-title">스타트업 · 웹 개발</span>
+              </button>
+            </div>
+
+            <div class="experience-panels">
+              <div class="tab-panel active" role="tabpanel" id="panel-0" aria-labelledby="tab-0" data-index="0">
+                <h3>
+                  <span class="panel-title">해커톤 우수상</span>
+                  <span class="panel-company">· 지역 상권 활성화 앱</span>
+                </h3>
+                <p class="panel-period">대학교 3학년 · 48시간</p>
+                <p>
+                  교내 해커톤에서 "지역 상권 활성화 앱"을 개발하여 우수상을 수상했습니다. 팀장을 맡아 5명의 팀원과 함께 React Native로 모바일 앱을 완성했습니다.
+                </p>
+                <p>
+                  백엔드 API 설계부터 프론트엔드 구현까지 전 과정에 참여하면서 풀스택 개발 경험을 쌓을 수 있었고, 짧은 시간 내에 팀원들의 역량을 파악하고 업무를 효율적으로 분배하는 리더십을 발휘했습니다.
+                </p>
+                <ul class="skill-list">
+                  <li>React Native</li>
+                  <li>API Design</li>
+                  <li>Team Leadership</li>
+                  <li>Full Stack</li>
+                </ul>
+              </div>
+
+              <div class="tab-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" data-index="1" hidden>
+                <h3>
+                  <span class="panel-title">학회 멘토링</span>
+                  <span class="panel-company">· 컴퓨터공학과 학회</span>
+                </h3>
+                <p class="panel-period">대학교 4년간</p>
+                <p>
+                  컴퓨터공학과 학회에서 활동하며 후배들에게 프로그래밍을 가르치는 멘토링을 진행했습니다. 복잡한 개념을 쉽게 설명하는 능력을 기를 수 있었습니다.
+                </p>
+                <p>
+                  이 경험은 현재 팀 내에서 코드 리뷰와 기술 공유를 할 때 큰 도움이 되고 있습니다. 지식을 나누고 함께 성장하는 문화를 중요하게 생각합니다.
+                </p>
+                <ul class="skill-list">
+                  <li>Mentoring</li>
+                  <li>Code Review</li>
+                  <li>Knowledge Sharing</li>
+                </ul>
+              </div>
+
+              <div class="tab-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" data-index="2" hidden>
+                <h3>
+                  <span class="panel-title">웹 개발</span>
+                  <span class="panel-company">· 스타트업</span>
+                </h3>
+                <p class="panel-period">졸업 후 2년</p>
+                <p>
+                  스타트업에서 웹 개발 업무를 담당하며 실무 경험을 쌓았습니다. 빠르게 변화하는 환경에서 새로운 기술을 학습하고 적용하며, 사용자 경험을 개선하는 기술적 솔루션을 찾는 데 집중했습니다.
+                </p>
+                <p>
+                  다양한 이해관계자와 협업하며 제품을 빠르게 만들고 개선하는 스타트업 문화 속에서 문제 해결 능력과 실무 역량을 키웠습니다.
+                </p>
+                <ul class="skill-list">
+                  <li>JavaScript</li>
+                  <li>React</li>
+                  <li>Web Development</li>
+                  <li>UX</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Goals -->
+      <section id="goals" class="section">
+        <h2 class="section-heading">
+          <span class="heading-index">05.</span>
+          <span class="heading-text">입사 후 포부</span>
+        </h2>
+        <div class="section-body">
+          <ol class="goals-list">
+            <li class="goal-item reveal">
+              <header class="goal-header">
+                <span class="goal-phase">Phase 01</span>
+                <h3 class="goal-title">빠른 적응과 팀 기여</h3>
+              </header>
+              <p>
+                입사 후에는 먼저 귀사의 개발 문화와 코딩 컨벤션에 빠르게 적응하여 팀의 일원으로서 역할을 다하겠습니다.
+              </p>
+            </li>
+            <li class="goal-item reveal">
+              <header class="goal-header">
+                <span class="goal-phase">Phase 02</span>
+                <h3 class="goal-title">단기 — 실력 향상과 도메인 이해</h3>
+              </header>
+              <p>
+                맡은 업무를 성실히 수행하면서 귀사의 비즈니스 도메인에 대한 이해도를 높이고, 기존 팀원들과의 협업을 통해 개발 실력을 향상시키겠습니다.
+              </p>
+            </li>
+            <li class="goal-item reveal">
+              <header class="goal-header">
+                <span class="goal-phase">Phase 03</span>
+                <h3 class="goal-title">중장기 — 기술 리더로의 성장</h3>
+              </header>
+              <p>
+                기술 리더로 성장하여 주니어 개발자들을 멘토링하고, 새로운 기술 도입과 개발 프로세스 개선에 기여하고 싶습니다. 특히 클라우드 기술과 마이크로서비스 아키텍처에 대한 전문성을 쌓아 서비스의 확장성과 안정성 향상에 기여하겠습니다.
+              </p>
+              <ul class="skill-list">
+                <li>Cloud</li>
+                <li>Microservices</li>
+                <li>Mentoring</li>
+              </ul>
+            </li>
+            <li class="goal-item reveal">
+              <header class="goal-header">
+                <span class="goal-phase">Vision</span>
+                <h3 class="goal-title">궁극적 비전</h3>
+              </header>
+              <p>
+                귀사와 함께 성장하여 IT 업계에서 인정받는 개발자가 되고, 사용자에게 진정한 가치를 제공하는 혁신적인 서비스 개발에 핵심적인 역할을 담당하고 싶습니다.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>
+          HTML, CSS, JavaScript로 제작된 자기소개 페이지입니다.<br>
+          <span class="footer-accent">김민수</span> · 소프트웨어 개발자
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
